@@ -1,1 +1,1 @@
-<a href="https://ibb.co/BC5Ps90"><img src="https://ibb.co/BC5Ps90" alt="SCHEMA" border="0" /></a>
+<a href="https://i.ibb.co/SNxbDm5/SGNL.png"><img src="https://i.ibb.co/SNxbDm5/SGNL.png" alt="SCHEMA" border="0" /></a>
